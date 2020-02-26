@@ -19,12 +19,12 @@ Bugfix releases doesn't change API and collects minor bugfixes and change in beh
 # Release step-by-step instructions
 1. [Create and update release notes in CHANGES.txt](#create-and-update-release-notes)
 2. [Change QTPROTOBUF_PROJECT_VERSION in root CMakeLists.txt](#change-qtprotobuf_project_version-in-root-cmakeliststxt)
-3. [Update documentation accordingly on gh-pages branch](#update-documentation-accordingly-on-gh-pages-branch)
-4. [Create release branch](#create-release-branch)
-5. [Create release tags](#create-release-tags)
-6. [Update tests if required](#update-tests-if-required)
-7. [Update ci rules](#update-ci-rules)
-8. [Update README](#update-readme)
+3. [Update tests if required](#update-tests-if-required)
+4. [Update ci rules](#update-ci-rules)
+5. [Update README](#update-readme)
+6. [Update documentation accordingly on gh-pages branch](#update-documentation-accordingly-on-gh-pages-branch)
+7. [Create release branch](#create-release-branch)
+8. [Create release tags](#create-release-tags)
 
 ## Create and update release notes
 
