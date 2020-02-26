@@ -1,1 +1,1 @@
-Welcome to the qtprotobuf wiki!
+[Release managment](Release-managment)
