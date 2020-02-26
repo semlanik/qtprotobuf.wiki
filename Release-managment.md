@@ -22,6 +22,9 @@ Bugfix releases doesn't change API and collects minor bugfixes and change in beh
 3. [Update documentation accordingly on gh-pages branch](#update-documentation-accordingly-on-gh-pages-branch)
 4. [Create release branch](#create-release-branch)
 5. [Create release tags](#create-release-tags)
+6. [Update tests if required](#update-tests-if-required)
+7. [Update ci rules](#update-ci-rules)
+8. [Update README](#update-readme)
 
 ## Create and update release notes
 
