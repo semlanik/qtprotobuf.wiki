@@ -104,7 +104,7 @@ git push -f origin gh-pages
 ## Create release branch
 Creating of this branch is only applicable for major and minor releases.
 
-Branch naming format *v&lt;major&gt;.&lt;minor&gt;*
+Branch naming format *&lt;major&gt;.&lt;minor&gt;*
 
 After release notes updated and version incremented accordingly, release commit should be created on master branch and pushed to remotes.
 
